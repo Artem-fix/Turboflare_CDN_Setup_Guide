@@ -485,3 +485,13 @@ sudo nano /etc/caddy/Caddyfile
 ![filestash(3)](/image/filestash(3).PNG)
 
 Всё! Возвращайтесь к клиентскому конфигу или ссылке и проверяйте в впн клиенте. На момент 29.07.2026 работает только в впн клиентах throne и incy
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=artem-fix%2Fturboflare_cdn_setup_guide&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=artem-fix/turboflare_cdn_setup_guide&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=artem-fix/turboflare_cdn_setup_guide&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=artem-fix/turboflare_cdn_setup_guide&type=date&legend=top-left" />
+ </picture>
+</a>
